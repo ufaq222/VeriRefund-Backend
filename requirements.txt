@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+transformers
+lime
+pymysql
+bcrypt
+python-multipart
+pydantic
